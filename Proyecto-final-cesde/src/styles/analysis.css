@@ -1,0 +1,89 @@
+.simple-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.chart-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.stats-simple {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e6eef8;
+}
+
+.stat-text {
+  font-size: 0.9rem;
+  color: #9fb4d8;
+}
+
+.info-section {
+  padding-left: 20px;
+}
+
+.info-section h3,
+.info-section h4 {
+  color: #e6eef8;
+  margin: 15px 0;
+  font-size: 1.1rem;
+}
+
+.top-list-simple {
+  margin: 15px 0;
+}
+
+.top-item-simple {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.item-number {
+  color: #9fb4d8;
+}
+
+.item-content {
+  flex: 1;
+}
+
+.item-title {
+  color: #e6eef8;
+  margin-bottom: 2px;
+}
+
+.item-stats {
+  color: #9fb4d8;
+  font-size: 0.9rem;
+}
+
+.detail-list {
+  margin-top: 10px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  color: #e6eef8;
+}
+
+.detail-count {
+  color: #9fb4d8;
+}
